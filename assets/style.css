@@ -10,3 +10,26 @@ header{background:rgba(246,245,240,.97);border-bottom:1px solid var(--line);posi
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 .resume{max-width:850px;padding:32px 0 65px}.resume-tools{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}.resume-tools .back{margin:0}.resume-heading{border-bottom:2px solid var(--blue);padding-bottom:24px}.resume-heading h1{font-size:clamp(3rem,6vw,5rem);margin:8px 0}.resume-heading p{font-size:1.35rem;font-weight:650;color:var(--ink)}.resume section{padding:24px 0;border-bottom:1px solid var(--line)}.resume h2{font-size:1.65rem;letter-spacing:-.035em;margin-bottom:12px}.resume section p{margin:5px 0}.resume-project{margin:15px 0}.resume-project h3{font-size:1.12rem;letter-spacing:-.025em}.resume-project a:hover{color:var(--blue)}
 @media print{header,footer,.resume-tools,.skip{display:none!important}:root,body{background:white;color:#111}.resume{width:100%;max-width:none;padding:0}.resume section{padding:10px 0}.resume-heading{padding-bottom:10px}.resume-heading h1{font-size:32pt}.resume h2{font-size:16pt}.resume p{color:#222;font-size:10pt;line-height:1.4}.resume-project{break-inside:avoid;margin:8px 0}.resume a{color:#111}.eyebrow{color:#222}@page{margin:15mm}}
+
+/* Dark portfolio palette */
+:root{color-scheme:dark;--paper:#101522;--white:#1a2233;--ink:#edf1fa;--muted:#aab7ce;--blue:#91a9ff;--line:#303b50;--dark:#121a2b}
+header{background:rgba(16,21,34,.97)}
+.monogram{background:#4669df;color:#fff}
+.hero{background:radial-gradient(ellipse at 83% 30%,#202e50 0,transparent 43%),var(--paper)}
+.dot{background:#91a9ff;box-shadow:0 0 0 4px #28365a}
+.primary{background:#5575e8;border-color:#5575e8;color:#fff}
+.primary:hover{background:#4565d6}
+.secondary,.nav-github{border-color:#44516a}
+.secondary:hover,.filters button:hover,.menu-toggle:hover{background:#24314a}
+.work{background:#141b2a}
+.card{background:#1a2335;box-shadow:0 3px 10px #0002}
+.card:hover{box-shadow:0 10px 25px #0004}
+.tags span{background:#29354c;color:#c3cfe7}
+.filters button{background:#1a2335;color:var(--muted)}
+.filters button[aria-pressed=true]{background:#91a9ff;border-color:#91a9ff;color:#131a2c}
+.art-number{background:#202a40;border-color:#52617e;color:#d3dff7}
+.filter-status{color:var(--muted)}
+.skills{background:#182239}
+.skill-grid>div{background:#202c43;border-color:#34435e}
+.detail-art{border-color:var(--line)}
+@media print{:root{color-scheme:light;--ink:#111;--muted:#222;--line:#ccc;--blue:#243c98;--paper:#fff}.resume-heading a{color:#222}}
